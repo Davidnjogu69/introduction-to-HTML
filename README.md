@@ -1,34 +1,63 @@
-# Week 2 - Day 1: HTML Introduction
+# HTML Learning Progress
 
-## Overview
-This folder contains my practice files for **Week 2, Day 1** of my web development learning journey.  
-Today I learned the **basic structure of an HTML document** and how to create a simple web page.
+This repository documents my journey learning HTML fundamentals.
 
-## Topics Covered
-- What HTML is
-- Basic structure of an HTML document
-- `<!DOCTYPE html>` declaration
-- `<html>` element
-- `<head>` section
-- `<title>` tag
-- `<body>` section
-- Headings (`<h1>`)
-- Paragraphs (`<p>`)
+## Week 2
 
-## Files in This Folder
+### Day 1: HTML Introduction
+Topics covered:
+- HTML document structure
+- <!DOCTYPE html>
+- <html>, <head>, and <body> tags
+- Headings and paragraphs
 
-| File | Description |
-|-----|-------------|
-| `index.html` | My first HTML page demonstrating the basic structure of an HTML document |
+Files:
+- week2-day1-html-intro/index.html
 
-## What I Practiced
-- Creating a simple HTML page
-- Adding a page title
-- Writing headings and paragraphs
-- Understanding how browsers interpret HTML structure
+---
 
-## Example Snippet
+### Day 2: HTML Text Elements
+Topics covered:
+- Headings (h1–h6)
+- Paragraphs
+- Bold and italic text
+- Line breaks and horizontal rules
+- Subscript and superscript
 
-```html
-<h1>Welcome to My Website</h1>
-<p>This is my first web page.</p>
+Files:
+- week2-day2-html-text-elements/about.html
+
+---
+
+### Day 3: HTML Lists and Links
+Topics covered:
+- Ordered lists
+- Unordered lists
+- Nested lists
+- Anchor tags
+- Linking between pages
+
+Files:
+- week2-day3-html-lists-and-links/
+
+---
+
+### Day 4: HTML Images and Multimedia
+Topics covered:
+- Adding images
+- Image attributes
+- Audio and video elements
+
+Files:
+- week2-day4-html-images-and-multimedia/
+
+---
+
+### Day 5: HTML Tables
+Topics covered:
+- Table structure
+- Table rows and cells
+- Table headers
+
+Files:
+- week2-day5-html-tables/
