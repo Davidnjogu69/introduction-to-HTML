@@ -38,19 +38,28 @@ Topics covered:
 - Linking between pages
 
 Files:
-- week2-day3-html-lists-and-links/
+- week2-day3-html-lists-and-links/about.html
+- week2-day3-html-lists-and-links/contact.html
+- week2-day3-html-lists-and-links/index.html
+- week2-day3-html-lists-and-links/links.html
+- week2-day3-html-lists-and-links/lists.html
 
 ---
 
 ### Day 4: HTML Images and Multimedia
 Topics covered:
-- Adding images
-- Image attributes
-- Audio and video elements
+- Adding images with `<img>`
+- Image attributes (src, alt, width/height, srcset)
+- `<figure>` and `<figcaption>`
+- Audio and video elements (`<audio>`, `<video>`)
+- Embedding videos
 
 Files:
-- week2-day4-html-images-and-multimedia/
-
+- week2-day4-html-images-and-multimedia/index.html
+- week2-day4-html-images-and-multimedia/figure_and_captions.html
+- week2-day4-html-images-and-multimedia/embeddig-videos.html
+- week2-day4-html-images-and-multimedia/images/
+- week2-day4-html-images-and-multimedia/videos/
 ---
 
 ### Day 5: HTML Tables
