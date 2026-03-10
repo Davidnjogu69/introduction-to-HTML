@@ -64,9 +64,13 @@ Files:
 
 ### Day 5: HTML Tables
 Topics covered:
-- Table structure
-- Table rows and cells
-- Table headers
+- Table structure (`<table>`, `<tr>`, `<td>`, `<th>`)
+- Table captions and headers (`<caption>`, `scope`)
+- Accessibility best practices for tables
+- Advanced table features (colspan/rowspan)
 
 Files:
-- week2-day5-html-tables/
+- week2-day5-html-tables/index.html
+- week2-day5-html-tables/structure-table.html
+- table-accessibility.html
+- advanced-table-features.html
