@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Table Example</title>
+</head>
+<body>
+    <h1>Profplanet Bootcamp Enrollment Data</h1>
+    
+    <p>
+        The following table shows enrollment statistics for the Profplanet 
+        Technology bootcamp programs for the first quarter of 2025. Data 
+        includes total enrollments, completion rates, and average satisfaction 
+        scores across three program tracks.
+    </p>
+    
+    <table>
+        <caption>
+            Q1 2025 Bootcamp Statistics - Enrollment and Performance Metrics
+        </caption>
+        <thead>
+            <tr>
+                <th scope="col">Program Track</th>
+                <th scope="col">Total Enrolled</th>
+                <th scope="col">Completed</th>
+                <th scope="col">Completion Rate</th>
+                <th scope="col">Avg. Satisfaction</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">Software Engineering</th>
+                <td>156</td>
+                <td>142</td>
+                <td>91%</td>
+                <td>4.7/5.0</td>
+            </tr>
+            <tr>
+                <th scope="row">Data Science</th>
+                <td>89</td>
+                <td>78</td>
+                <td>88%</td>
+                <td>4.5/5.0</td>
+            </tr>
+            <tr>
+                <th scope="row">Cyber Security</th>
+                <td>67</td>
+                <td>61</td>
+                <td>91%</td>
+                <td>4.8/5.0</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row">Total / Average</th>
+                <td>312</td>
+                <td>281</td>
+                <td>90%</td>
+                <td>4.7/5.0</td>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <p>
+        <strong>Note:</strong> Completion rate is calculated as (Completed / Total Enrolled) × 100. 
+        Satisfaction scores are based on exit surveys using a 5-point Likert scale.
+    </p>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Table Features</title>
+</head>
+<body>
+
+    <!---Here am doing the Caption--->
+    <h2>Student Performance Comparison</h2>
+    <table>
+        <caption>
+            Table 1: Student Performance Comparison - Final Exams 2025
+        </caption>
+        <thead>
+            <tr>
+                <th scope="col">Student</th>
+                <th scope="col">Score</th>
+                <th scope="col">Grade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Alice Johnson</td>
+                <td>94</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Bob Williams</td>
+                <td>87</td>
+                <td>B</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!---Here am doing the Colspan-->
+    <h2>Products Comparison</h2>
+    <table>
+        <thead>
+            <tr>
+                <th scope="col">Feature</th>
+                <th scope="col" colspan="3">Subscription Plans</th>
+            </tr>
+            <tr>
+                <th scope="col"></th>
+                <th scope="col">Basic</th>
+                <th scope="col">Pro</th>
+                <th scope="col">Enterprise</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">Storage</th>
+                <td>10 GB</td>
+                <td>100 GB</td>
+                <td>Unlimited</td>
+            </tr>
+            <tr>
+                <th scope="row">Users</th>
+                <td>1</td>
+                <td>5</td>
+                <td>Unlimited</td>
+            </tr>
+            <tr>
+                <th scope="row">Support</th>
+                <td>Email</td>
+                <td>Email + Chat</td>
+                <td>24/7 Phone</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!---Here am doing the Rowspan-->
+    <h2>Class Schedule</h2>
+    <table>
+        <caption>Monday Class Schedule - Room 301</caption>
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Subject</th>
+                <th scope="col">Instructor</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>9:00 - 10:30</td>
+                <td rowspan="2">Web Development</td>
+                <td rowspan="2">Dr. Jane Smith</td>
+            </tr>
+            <tr>
+                <td>10:45 - 12:15</td>
+            </tr>
+            <tr>
+                <td>13:00 - 14:30</td>
+                <td>Database Systems</td>
+                <td>Prof. John Doe</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!---Here am Combining Colspan and Rowspan--->
+    <h2>Complex Report</h2>
+    <table>
+        <caption>Quarterly Sales by Region and Product Category</caption>
+    <thead>
+        <tr>
+            <th scope="col" rowspan="2">Region</th>
+            <th scope="col" colspan="3">Q1 2025 Sales (KES)</th>
+        </tr>
+        <tr>
+            <th scope="col">Electronics</th>
+            <th scope="col">Furniture</th>
+            <th scope="col">Clothing</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th scope="row">Nairobi</th>
+            <td>1,250,000</td>
+            <td>890,000</td>
+            <td>450,000</td>
+        </tr>
+        <tr>
+            <th scope="row">Mombasa</th>
+            <td>780,000</td>
+            <td>560,000</td>
+            <td>320,000</td>
+        </tr>
+        <tr>
+            <th scope="row">Kisumu</th>
+            <td>450,000</td>
+            <td>320,000</td>
+            <td>180,000</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <th scope="row">Total</th>
+            <td>2,480,000</td>
+            <td>1,770,000</td>
+            <td>950,000</td>
+        </tr>
+    </tfoot>
+    </table>
+</body>
+</html>
